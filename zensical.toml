@@ -34,7 +34,7 @@ nav = [
 
   { "Knowledge Graph" = [
     "knowledgeGraph/knowledgeGraph.md",
-    "neo4j.md"
+    "knowledgeGraph/neo4j.md"
   ] },
 
   { "OSPool Processing" = [
