@@ -4,6 +4,12 @@ icon: lucide/code
 
 # Front End React Development
 
+The main code base for front end development is found here:
+
+https://github.com/CI-CMG/water-column-sonar-ui
+
+The project uses React 19 with Vite.
+
 ## Headers
 
 ```
@@ -101,11 +107,4 @@ ___
 Use backslash to escape: \* \_ \# \`
 ```
 
-## Line breaks
 
-```
-End a line with two spaces  
-to create a line break.
-
-Or use a blank line for a new paragraph.
-```

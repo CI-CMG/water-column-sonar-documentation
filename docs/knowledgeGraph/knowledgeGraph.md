@@ -2,7 +2,15 @@
 icon: lucide/graph-star
 ---
 
-# Neo4J Knowledge Graph 
+# Knowledge Graph 
+
+```
+# TODO:
+- [ ] Describe the knowledge graph
+- [ ] Incomplete task
+- [ ] Another task
+```
+
 
 ## Headers
 

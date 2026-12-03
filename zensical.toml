@@ -11,15 +11,48 @@ repo_url = "https://github.com/CI-CMG/water-column-sonar-documentation"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
-  { "Sonar AI" = "sonarai.md" },
-  { "Semantic Annotations" = "annotation.md" },
-  { "STAC Catalog" = "catalog.md" },
-  { "Neo4J Knowledge Graph" = "knowledgeGraph.md" },
-  { "OSPool Processing" = "ospool.md" },
-  { "Python Processing" = "processing.md" },
-  { "Front End Development" = "ui.md" },
-  { "Visualization" = "visualization.md" },
+  { "Welcome" = "index.md" },
+
+  { "EchoFish" = [
+    "annotation.md",
+    "processing.md"
+  ] },
+
+  { "Deep Learning" = [
+    "ai/water-column-sonar-ai.md",
+    "ai/sonarai.md",
+    "ai/ncai.md",
+  ] },
+
+  { "Semantic Annotations" = [
+    "annotation.md"
+  ] },
+
+  { "Catalog" = [
+    "stacCatalog.md"
+  ] },
+
+  { "Knowledge Graph" = [
+    "knowledgeGraph/knowledgeGraph.md",
+    "neo4j.md"
+  ] },
+
+  { "OSPool Processing" = [
+    "ospool.md"
+  ] },
+
+  { "Visualization" = [
+    "visualization.md",
+    "ui.md"
+  ] },
+
+  { "Climate" = [
+    "ncar.md",
+    "argo.md",
+    "crocoLake.md",
+  ] },
+
+  { "Reference" = "reference.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
